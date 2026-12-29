@@ -5,6 +5,9 @@ import heroImg from './assets/hero.png'
 import { setupCounter } from './counter.ts'
 import './bases/01-const-let.ts'
 import './bases/02-template.string'
+import './bases/03-object-literal.ts'
+import './bases/03-object-literal-ver-02.ts'
+import './bases/04-arrays.ts'
 
 document.querySelector<HTMLDivElement>('#app')!.innerHTML = `
 <section id="center">
