@@ -8,6 +8,7 @@ import './bases/02-template.string'
 import './bases/03-object-literal.ts'
 import './bases/03-object-literal-ver-02.ts'
 import './bases/04-arrays.ts'
+import './bases/05-functions.ts'
 
 document.querySelector<HTMLDivElement>('#app')!.innerHTML = `
 <section id="center">
