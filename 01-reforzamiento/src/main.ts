@@ -9,6 +9,8 @@ import './bases/03-object-literal.ts'
 import './bases/03-object-literal-ver-02.ts'
 import './bases/04-arrays.ts'
 import './bases/05-functions.ts'
+import './bases/06-obj-destructuring.ts'
+import './bases/07-array-destructuring.ts'
 
 document.querySelector<HTMLDivElement>('#app')!.innerHTML = `
 <section id="center">
